@@ -1,0 +1,1 @@
+Bu uygulama, kişisel veya kurumsal bağlantılarınızı dijital bir ortamda güvenle saklamak, yönetmek ve ihtiyaç anında hızlıca ulaşmak için tasarlanmış bir Windows Forms çözümüdür. Modern bir rehberin sunduğu tüm temel fonksiyonları sade ve etkili bir arayüzle sunar.
